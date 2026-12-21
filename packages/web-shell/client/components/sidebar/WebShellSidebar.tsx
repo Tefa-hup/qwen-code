@@ -10549,6 +10549,7 @@ export function WebShellSidebar({
                                       !ws.primary;
                                     const canManage =
                                       projectFeaturesEnabled &&
+                                      ws.primary &&
                                       ws.trusted &&
                                       Boolean(onOpenWorkspaceManagement) &&
                                       (ws.primary || (realPath && !ws.ssh));
