@@ -16,16 +16,14 @@
     "test:harness:ci": "cross-env QWEN_RUN_SLOW_TESTS=1 vitest run",
     "typecheck": "tsc --noEmit"
   },
-  "files": [
-    "dist"
-  ],
+  "files": ["dist"],
   "dependencies": {
     "@qwen-code/resource": "file:../resource",
     "@anthropic-ai/sdk": "^0.81.0",
     "@google/genai": "1.30.0",
     "@lydell/node-pty": "1.1.0",
     "@modelcontextprotocol/client": "2.2.0",
-    "@modelcontextprotocol/core": "2.0.0",
+    "@modelcontextprotocol/core": "2.2.0",
     "@opentelemetry/api": "^1.9.0",
     "@opentelemetry/api-logs": "^0.211.0",
     "@opentelemetry/exporter-logs-otlp-http": "^0.211.0",
@@ -71,9 +69,7 @@
     "yauzl": "3.4.0",
     "zod": "^4.6.7"
   },
-  "optionalDependencies": {
-    "keytar": "^7.9.0"
-  },
+  "optionalDependencies": {"keytar": "^7.9.0"},
   "devDependencies": {
     "@types/fast-levenshtein": "^0.0.4",
     "@types/js-yaml": "^4.0.9",
@@ -85,30 +81,13 @@
     "jszip": "^3.10.1",
     "vitest": "^3.2.7"
   },
-  "engines": {
-    "node": ">=20.18.1"
-  },
+  "engines": {"node": ">=20.18.1"},
   "exports": {
-    ".": {
-      "types": "./dist/index.d.ts",
-      "default": "./dist/index.js"
-    },
-    "./test-utils": {
-      "types": "./dist/src/test-utils/index.d.ts",
-      "default": "./dist/src/test-utils/index.js"
-    },
-    "./plugin-management": {
-      "types": "./dist/plugin-management.d.ts",
-      "default": "./dist/plugin-management.js"
-    },
-    "./sessions": {
-      "types": "./dist/sessions.d.ts",
-      "default": "./dist/sessions.js"
-    },
-    "./process-guard": {
-      "types": "./dist/process-guard.d.ts",
-      "default": "./dist/process-guard.js"
-    },
+    ".": {"types": "./dist/index.d.ts", "default": "./dist/index.js"},
+    "./test-utils": {"types": "./dist/src/test-utils/index.d.ts", "default": "./dist/src/test-utils/index.js"},
+    "./plugin-management": {"types": "./dist/plugin-management.d.ts", "default": "./dist/plugin-management.js"},
+    "./sessions": {"types": "./dist/sessions.d.ts", "default": "./dist/sessions.js"},
+    "./process-guard": {"types": "./dist/process-guard.d.ts", "default": "./dist/process-guard.js"},
     "./*": "./*"
   }
 }
